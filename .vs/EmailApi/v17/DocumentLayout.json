@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0AE9DF2-1FF1-4D5C-861D-5F56C685D6AC}|EmailApi\\EmailApi.csproj|g:\\angular_portfolio\\emailapi\\emailapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0AE9DF2-1FF1-4D5C-861D-5F56C685D6AC}|EmailApi\\EmailApi.csproj|solutionrelative:emailapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0AE9DF2-1FF1-4D5C-861D-5F56C685D6AC}|EmailApi\\EmailApi.csproj|g:\\angular_portfolio\\emailapi\\emailapi\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0AE9DF2-1FF1-4D5C-861D-5F56C685D6AC}|EmailApi\\EmailApi.csproj|solutionrelative:emailapi\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0AE9DF2-1FF1-4D5C-861D-5F56C685D6AC}|EmailApi\\EmailApi.csproj|g:\\angular_portfolio\\emailapi\\emailapi\\models\\emailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0AE9DF2-1FF1-4D5C-861D-5F56C685D6AC}|EmailApi\\EmailApi.csproj|solutionrelative:emailapi\\models\\emailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\EmailApi\\Program.cs",
+              "RelativeDocumentMoniker": "EmailApi\\Program.cs",
+              "ToolTip": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\EmailApi\\Program.cs",
+              "RelativeToolTip": "EmailApi\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAABwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:31:34.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailController.cs",
+              "DocumentMoniker": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\EmailApi\\Controllers\\EmailController.cs",
+              "RelativeDocumentMoniker": "EmailApi\\Controllers\\EmailController.cs",
+              "ToolTip": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\EmailApi\\Controllers\\EmailController.cs",
+              "RelativeToolTip": "EmailApi\\Controllers\\EmailController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:28:33.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailRequest.cs",
+              "DocumentMoniker": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\EmailApi\\Models\\EmailRequest.cs",
+              "RelativeDocumentMoniker": "EmailApi\\Models\\EmailRequest.cs",
+              "ToolTip": "G:\\ANGULAR_PORTFOLIO\\EmailApi\\EmailApi\\Models\\EmailRequest.cs",
+              "RelativeToolTip": "EmailApi\\Models\\EmailRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:24:12.863Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
